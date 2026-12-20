@@ -1,0 +1,553 @@
+---
+title: "When Freedom Requires Fewer Choices"
+subtitle: "Discipline, Regulation, and the Strange Economics of Self-Control"
+author: "-YY-"
+date: "2026-12-20"
+categories: [economics, regulation, behavioral economics, Japan, public policy]
+# bibliography: references.bib
+# nocite: '@*'
+---
+
+For much of my life, I instinctively disliked regulation. I still don't like regulation in genral.
+
+Freedom seemed simple. Give people choices. Let them decide.
+
+And markets coordinate.
+
+Individuals know their own preferences better than governments do.
+
+The argument is powerful because much of the time it is true.
+
+But over the years, I have become less convinced that freedom always means having more options.
+
+Sometimes the opposite seems to be true. Sometimes the ability to live according to our own deeper goals depends on removing choices before they can tempt us.
+
+Think about going to the gym.
+
+If every evening I ask myself:
+
+> Should I go today?
+
+I have created a daily negotiation with myself.
+
+I can postpone or rationalize. I can decide I am tired.
+
+And I can promise to go tomorrow.
+
+The freedom to choose every day becomes the freedom to avoid doing what I had previously decided was good for me.
+
+But if 6:00 p.m. simply *is gym time*, the problem changes.
+
+The option has been removed.
+
+And paradoxically, I may become **more free** to achieve the outcome I wanted in the first place. That sounds like a contradiction.
+
+But perhaps it is not. Perhaps some forms of freedom exist only because certain choices have been eliminated.
+
+# Two Meanings of Freedom
+
+The standard economic intuition is straightforward.
+
+Suppose a person chooses from a set of alternatives, $X$.
+
+If we enlarge that choice set to $X'$, where
+
+$$
+X \subset X',
+$$
+
+the person cannot be worse off.
+
+After all, all the old options remain available.
+
+The individual can simply ignore the new ones.
+
+Under this view:
+
+$$
+\text{more choice}
+\rightarrow
+\text{more freedom}.
+$$
+
+This logic is central to economics.
+
+It underlies much of consumer theory, arguments for competition, skepticism about paternalism, and the idea that restrictions generally reduce welfare.
+
+But the conclusion relies on a strong assumption. It assumes that the person choosing today is fully aligned with the person who will live with the consequences tomorrow.
+
+That is often not how human beings behave.
+
+We procrastinate; We discount the future; We eat things we had decided not to eat; We spend money we meant to save; We check social media when we planned to work; We choose comfort today and regret it tomorrow.
+
+So the relevant conflict may not be between **my preferences and the government's preferences**.
+
+It may be between **my present self and my future self**.
+
+Then the model becomes something more like:
+
+$$
+U_{\text{today}}(x)
+\neq
+U_{\text{long-run}}(x).
+$$
+
+Once that is true, more choice does not automatically mean greater effective freedom.
+
+# Odysseus Understood This Before Economists Did
+
+The classic example is Odysseus.
+
+He wants to hear the Sirens. He also knows that once he hears them, his preferences will change.
+
+So he tells his sailors to tie him to the mast and ignore his future instructions to release him.
+
+Odysseus voluntarily removes his future freedom.
+
+Why?
+
+Because he understands that the future version of himself will not make the choice that the present version considers best.
+
+This is a **commitment device**.
+
+The same idea appears everywhere.
+
+Automatic savings deductions; A deadline that cannot be extended; Deleting a food-delivery app; Leaving the credit card at home; Buying only healthy food before hunger arrives; Scheduling the gym at the same time every day.
+
+In each case, freedom or more precisely discipline is preserved not by maintaining every option but by strategically eliminating some of them.
+
+A useful way to express this is:
+
+$$
+\text{effective freedom}
+=
+\text{choice}
++
+\text{self-control}
++
+\text{commitment}.
+$$
+
+If self-control is costly, commitment becomes especially valuable.
+
+# Japan and the School Lunch
+
+This is why Japan's school-lunch system is so fascinating.
+
+Japan does not simply tell children to "make healthy choices". It structures the environment in which those choices are made.
+
+The modern Japanese school-lunch system was institutionalized through the **School Lunch Program Act of 1954**. The Ministry of Education describes school lunch not merely as food provision but as part of school education. Today, virtually all elementary schools and more than 90 percent of junior-high schools provide school lunch. ([MEXT](https://www.mext.go.jp/content/20230920-mxt_kenshoku-000008678_2.pdf))
+
+The important feature is not only nutritional quality. It is the absence of the familiar cafeteria choice architecture. In many Japanese schools, students do not walk past twenty dishes and choose among fries, pizza, salad, dessert, and soda.
+
+The class eats essentially the same meal. Students often take turns serving one another. And the teacher eats with them. The menu is planned to meet nutritional standards.
+
+School lunch is treated as what the Ministry calls a **"living teaching material."**
+
+In other words, Japan does not merely teach healthy eating. It embeds healthy eating into routine. The school lunch is education through repetition.
+
+That is a fundamentally different philosophy from:
+
+> Here are many options. We have told you which ones are healthy. Now exercise your freedom correctly.
+
+Japan partly eliminates the decision. And that may be exactly why it works.
+
+# Teaching Preferences, Not Just Satisfying Them
+
+Economics usually begins with preferences as given. People like what they like.
+
+Policy then asks how best to allow those preferences to be expressed.
+
+But children do not arrive in the world with fixed preferences over broccoli, rice, fish, fast food, or sugar.
+
+Preferences are learned.
+
+Hence, repeated exposure matters. Social norms matter. Family habits matter. And institutions matter.
+
+So school lunch can be interpreted as something deeper than nutrition policy.
+
+It is a mechanism for **preference formation**.
+
+The process might look like:
+
+$$
+\text{repeated exposure}
++
+\text{social routine}
++
+\text{nutrition education}
+\rightarrow
+\text{habit formation}.
+$$
+
+Japan formalized this idea further in 2005 through the **Basic Act on Shokuiku**, or food and nutrition education.
+
+The law explicitly defines shokuiku as helping people acquire knowledge about food and the ability to make appropriate dietary choices. It treats food education as something that should occur across schools, households, communities, and other parts of society. ([Ministry of Agriculture, Forestry and Fisheries](https://www.maff.go.jp/j/syokuiku/wpaper/r7/pdf/wpaper_shokuiku_fy2025.pdf))
+
+This is an important distinction.
+
+The state is not only regulating outcomes. It is trying to shape the capabilities that produce choices.
+
+# The Japanese Health Paradox
+
+Japan's health outcomes make this especially interesting. By many conventional indicators, Japan should not look quite as healthy as it does.
+
+Salt intake remains high; Men smoke more than in some other rich countries; People sleep relatively little; Carbohydrates, including white rice, remain central to the diet; Gym culture is not especially dominant.
+
+Yet obesity is remarkably low.
+
+The OECD reports measured adult obesity in Japan at about **4.3 percent**, compared with an OECD average of **25.7 percent**. ([OECD, 2026](https://www.oecd.org/en/publications/the-health-and-economic-benefits-of-tackling-non-communicable-diseases_cf2ee573-en/japan_919cb868-en.html))
+
+That does not mean Japanese regulation explains everything.
+
+Dietary traditions, urban design, portion sizes, social norms and even genetics and healthcare matters. But the institutional environment clearly differs from that of countries where health policy often relies heavily on individual choice.
+
+Japan frequently embeds health decisions into routines.
+
+The interesting question is whether that makes people less free—or whether it helps them become more capable of exercising freedom effectively.
+
+# The "Metabo Law" Was Never Really a Law Against Being Fat
+
+One of the more famous examples is Japan's so-called "metabo law."
+
+Headlines sometimes described it as making obesity illegal. That is misleading.
+
+Since 2008, Japanese health insurers have been required to provide **specific health checkups** for people aged 40 to 74. The program includes screening for metabolic risk factors, and waist circumference thresholds of **85 cm for men** and **90 cm for women** are used as part of the assessment. People meeting certain criteria can receive health guidance. ([Ministry of Health, Labour and Welfare](https://www.mhlw.go.jp/content/10500000/001463115.pdf))
+
+The individual is not fined for having a large waist. The incentive works mainly through the institutional structure around health insurers and preventive care.
+
+And that is important. The policy does not simply say:
+
+> Lose weight or pay a penalty.
+
+Instead, it creates a system in which screening becomes normal, risk is identified early, counseling is institutionalized, and someone in the system is held responsible for follow-up.
+
+Again, the pattern is not:
+
+$$
+\text{choice}
+\rightarrow
+\text{advice}.
+$$
+
+It is closer to:
+
+$$
+\text{routine screening}
+\rightarrow
+\text{feedback}
+\rightarrow
+\text{structured intervention}.
+$$
+
+Japan repeatedly turns behavior into systems.
+
+# Regulation Is Not One Thing
+
+This is where the usual debate over "regulation versus freedom" becomes too crude.
+
+Regulation can take many forms.
+
+A government can provide information. It can educate, set defaults, alter incentives, impose standards, and also sometimes prohibit choices.
+
+These are very different interventions and we might think of them as a spectrum:
+
+$$
+\text{information}
+\rightarrow
+\text{education}
+\rightarrow
+\text{default}
+\rightarrow
+\text{incentive}
+\rightarrow
+\text{constraint}
+\rightarrow
+\text{prohibition}.
+$$
+
+Good policy asks where on this spectrum intervention is justified.
+
+A warning label leaves choice almost completely intact; Automatic pension enrollment preserves an opt-out but changes the defaultl A school lunch narrows the immediate choice set; A smoking ban removes certain choices in shared spaces; A food-safety law eliminates products that fail minimum standards.
+
+Calling all of these simply "regulation" hides more than it reveals.
+
+# The Critical Distinction: Self-Discipline Versus External Discipline
+
+My gym example has one important advantage over public regulation.
+
+I impose the rule on myself. More specifically, I choose at time $t=0$ to restrict myself at time $t=1$.
+
+Government regulation is different. Someone else decides which choices should disappear. And tThat immediately raises difficult questions:
+
+> Who decides?
+
+> How much do they know?
+
+> What if they are wrong?
+
+> What if the rule is captured by powerful interests?
+
+> What if one rule is applied to people whose circumstances differ?
+
+These are not minor concerns.
+
+They are the reason skepticism about regulation remains important.
+
+The Japanese food story itself contains a warning.
+
+In 1985, Japanese dietary advice encouraged people to consume a very large variety of foods each day. The idea became widely known, but later guidance moved away from a rigid numerical target as nutrition thinking evolved.
+
+That reveals the danger of successful policy.
+
+When government advice has high credibility, many people follow it.
+
+So:
+
+$$
+\text{good rule}
+\times
+\text{millions of people}
+=
+\text{large benefit},
+$$
+
+but also:
+
+$$
+\text{bad rule}
+\times
+\text{millions of people}
+=
+\text{large harm}.
+$$
+
+Effective regulation scales success.
+
+But it can also scale mistakes.
+
+# Freedom Can Be Reduced by Other People's Freedom
+
+There is another reason the simple pro-choice argument sometimes fails.
+
+Individual choices can spill over onto other people.
+
+Consider the haze problem in Southeast Asia.
+
+Suppose a landholder can clear land cheaply using fire. From the landholder's point of view, the choice may be rational. But the smoke affects millions of people in Indonesia, Malaysia, Singapore, Brunei, and Thailand.
+
+One person's freedom to burn reduces everyone else's freedom to breathe clean air.
+
+In that case:
+
+$$
+\text{my freedom}
+\rightarrow
+\text{your cost}.
+$$
+
+This is the standard externality problem.
+
+The same logic appears in traffic rules. A red light removes my freedom to enter an intersection whenever I wish. But because everyone accepts that restriction, we all gain a much more valuable freedom:
+
+the ability to drive through the city without treating every intersection as a negotiation.
+
+So:
+
+$$
+\text{less local freedom}
+\rightarrow
+\text{more system-level freedom}.
+$$
+
+This is not a paradox once we recognize that freedom is relational.
+
+My choices affect your choices.
+
+# Markets Themselves Depend on Restrictions
+
+This point goes even further.
+
+Markets are often described as systems of freedom. And to a large extent they are.
+
+But markets function only because some choices are prohibited.
+
+For example, you aren't allowed to steal; You cannot forge contracts, sell someone else's property, and you cannot normally default on contractual obligations without consequences. You cannot drive through a red light to deliver goods faster.
+
+Property rights themselves are restrictions. They tell everyone except the owner:
+
+> You may not use this resource without permission.
+
+So even a highly market-oriented society depends on rules that eliminate choices.
+
+The relevant question is therefore never:
+
+> Regulation or no regulation?
+
+Every functioning economy is regulated in the broad sense.
+
+The interesting question is:
+
+> **Which restrictions make voluntary exchange and individual agency possible, and which restrictions merely suppress them?**
+
+That is much harder.
+
+# Discipline as an Institution
+
+The gym example suggests another way to think about institutions.
+
+Institutions are often described as rules of the game. But rules also reduce decision costs.
+
+If I know that I exercise every day at 6:00 p.m., I do not have to reconsider the issue every day.
+
+If children receive a nutritionally balanced lunch at school, families do not have to solve the same food-choice problem every lunchtime.
+
+If traffic lights coordinate intersections, drivers do not have to negotiate priority continuously.
+
+If pension contributions are automated, individuals do not have to remember to save every month.
+
+Discipline therefore has an economic value because it reduces the cost of repeated decision-making.
+
+We might write:
+
+$$
+\text{effective institution}
+=
+\text{coordination}
++
+\text{commitment}
++
+\text{lower decision cost}.
+$$
+
+That is a very different way of viewing regulation. It is not merely coercion.
+
+Sometimes it is a technology for reducing the number of decisions that need to be made.
+
+# But We Should Be Careful About Who Designs the Rule
+
+This does not imply that experts should design every aspect of life. Quite the opposite.
+
+The more powerful the rule, the more carefully we should ask whether it is necessary.
+
+A useful test might involve four questions.
+
+First, is there a genuine problem of self-control, information, coordination, or externality?
+
+Second, is the intervention targeted at that problem?
+
+Third, can people retain meaningful autonomy where autonomy matters?
+
+Fourth, is the rule reversible if evidence shows that it is wrong?
+
+This creates a useful hierarchy.
+
+Where information works, use information.
+
+Where defaults work, use defaults.
+
+Where incentives work, use incentives.
+
+Reserve prohibition for cases where the external cost or danger is sufficiently large.
+
+That is not anti-regulation.
+
+It is disciplined regulation.
+
+# The Goal Is Not Maximum Choice
+
+One reason I find this issue increasingly interesting is that modern consumer societies often treat choice as an unquestioned good.
+
+More products; More menus; More apps; More channels; More investment options; More ways to spend; More ways to be distracted.
+
+But every choice also imposes a cognitive cost.
+
+At some point:
+
+$$
+\text{more choice}
+\rightarrow
+\text{more decision burden}.
+$$
+
+And if choice repeatedly exploits our short-term biases, the cost becomes larger still.
+
+A world in which everything is permanently optional may not create autonomous people. In fact, it may create exhausted people constantly negotiating with themselves and/or with others.
+
+The absence of structure is not necessarily freedom. Sometimes it is just friction.
+
+# Freedom as Agency
+
+This leads to a distinction I increasingly find useful.
+
+Freedom can mean **having options**.
+
+But it can also mean **having agency**: the ability to act according to the person you want to be.
+
+These are not identical.
+
+Suppose I have complete freedom to skip the gym.
+
+I exercise that freedom every day. Ten years later, I may have less freedom to climb stairs, travel comfortably, or remain physically independent.
+
+The short-run choice set was larger. The long-run capability set became smaller.
+
+So perhaps we should distinguish:
+
+$$
+\text{freedom of choice}
+$$
+
+from:
+
+$$
+\text{freedom through capability}.
+$$
+
+A well-designed commitment device sacrifices some of the first to preserve more of the second.
+
+That seems to me the deeper insight behind the Japanese school lunch.
+
+# Japan Also Shows the Limits
+
+None of this means Japan has solved health.
+
+It has not.
+
+Salt intake remains high. The current average intake is around **10 grams per day**, roughly twice the WHO's recommended maximum of 5 grams.
+
+Japan also faces a problem at the opposite end of the weight distribution. Around one in five women in their twenties is underweight by Japanese health-survey measures, and the country's own food-education framework has acknowledged excessive thinness as a health concern.
+
+Okinawa offers another warning.
+
+Once celebrated for extraordinary longevity, Okinawa experienced major dietary change after the war, including much greater exposure to American-style processed food and fast food. Male life-expectancy rankings within Japan fell sharply over subsequent decades, while obesity increased.
+
+The lesson is not that Japanese culture produces perfect health.
+
+It is that environments shape behavior. When the environment changes, behavior changes too. That reinforces rather than weakens the broader argument.
+
+# The Paradox
+
+I used to think that freedom and regulation were natural opposites. Increasingly, I think the relationship is more complicated. Sometimes freedom requires protection from the choices of other people. Sometimes it requires protection from our own short-term impulses. Sometimes rules create coordination. Sometimes defaults create discipline. Sometimes eliminating a choice makes a more important choice possible. The real challenge is deciding which choices deserve protection and which choices deserve constraint. And that is not easy.
+
+But perhaps the goal of good institutions is not to maximize the number of choices available at every moment. Perhaps it is to create the conditions under which people can actually live according to their deeper goals.
+
+In that sense:
+
+$$
+\boxed{\text{some freedoms exist only because certain choices have been removed}.}
+$$
+
+The gym at 6:00 p.m. is a trivial example: School lunch is a larger one; Traffic rules are another; Environmental regulation is another.
+
+The principle is the same. Discipline can look like a loss of freedom when viewed one decision at a time.
+
+But viewed across a lifetime—or across an entire society—it may sometimes be what makes freedom possible.
+
+# References and Further Reading
+
+- **Ministry of Education, Culture, Sports, Science and Technology (MEXT).** [Japanese School Lunches and Shokuiku.](https://www.mext.go.jp/content/20230920-mxt_kenshoku-000008678_2.pdf)
+- **Ministry of Agriculture, Forestry and Fisheries (2026).** [Basic Framework of the Policies for the Promotion of Shokuiku.](https://www.maff.go.jp/j/syokuiku/wpaper/r7/pdf/wpaper_shokuiku_fy2025.pdf)
+- **Ministry of Health, Labour and Welfare.** [Measures against Noncommunicable Diseases: Specific Health Checkups and Specific Health Guidance.](https://www.mhlw.go.jp/content/10500000/001463115.pdf)
+- **Ministry of Health, Labour and Welfare.** [Health Handbook: Interpreting Specific Health Checkup Results.](https://www.smartlife.mhlw.go.jp/pdf/kenkotecho_landscape_2023_A_eng.pdf)
+- **OECD (2026).** [The Health and Economic Benefits of Tackling Non-Communicable Diseases: Japan.](https://www.oecd.org/en/publications/the-health-and-economic-benefits-of-tackling-non-communicable-diseases_cf2ee573-en/japan_919cb868-en.html)
